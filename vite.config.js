@@ -19,5 +19,5 @@ function thumbs() {
 // Repo name on GitHub Pages: https://<user>.github.io/nickvw-art/
 export default defineConfig(({ command }) => ({
   plugins: [thumbs(), react()],
-  base: '/',
+  base: './',
 }))
